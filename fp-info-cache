@@ -1,4 +1,4 @@
-24869687539562761
+24871482495038121
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -57315,6 +57315,13 @@ One digit LED 7 segment SA39-11 SC39-11 SA39-12 SC39-12
 0
 10
 10
+ESP32-C3 SuperMini
+ESP32-C3_SuperMini
+
+
+0
+16
+16
 ESP8266
 ESP-01
 Module, ESP-8266, ESP-01, 8 pin
